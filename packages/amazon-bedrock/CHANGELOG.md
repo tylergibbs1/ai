@@ -1,5 +1,15 @@
 # @ai-sdk/amazon-bedrock
 
+## 4.0.139
+
+### Patch Changes
+
+- 7d821cf: Pass through `s3://` image URLs to Amazon Bedrock Converse as S3 image sources instead of downloading them.
+- Updated dependencies [2f11af1]
+- Updated dependencies [b7afc80]
+  - @ai-sdk/openai@3.0.87
+  - @ai-sdk/anthropic@3.0.100
+
 ## 4.0.138
 
 ### Patch Changes
