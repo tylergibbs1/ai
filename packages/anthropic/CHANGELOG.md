@@ -1,5 +1,11 @@
 # @ai-sdk/anthropic
 
+## 2.0.89
+
+### Patch Changes
+
+- 5bb3ae4: Warn when an unknown model uses the default 4096 max output token limit.
+
 ## 2.0.88
 
 ### Patch Changes

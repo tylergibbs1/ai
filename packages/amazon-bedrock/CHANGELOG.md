@@ -1,5 +1,14 @@
 # @ai-sdk/amazon-bedrock
 
+## 3.0.109
+
+### Patch Changes
+
+- a5065c5: Pass through `s3://` image URLs to Amazon Bedrock Converse as S3 image sources instead of downloading them.
+- 503e809: fix(provider/amazon-bedrock): omit unsigned reasoning from conversation history
+- Updated dependencies [5bb3ae4]
+  - @ai-sdk/anthropic@2.0.89
+
 ## 3.0.108
 
 ### Patch Changes
